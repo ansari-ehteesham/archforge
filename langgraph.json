@@ -1,0 +1,7 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "agent": "./scripts/notebooks/Learning-Project-01-modular.py:agent"
+  },
+  "env": ".env"
+}
